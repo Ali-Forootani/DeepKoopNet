@@ -1,0 +1,103 @@
+--simulate linear \
+--num_traj 50 \
+--traj_len 300 \
+--dt 0.02 \
+--physical_model identity \
+--feature_window 16 \
+--patch_len 4 \
+--d_model 16 \
+--num_heads 2 \
+--num_layers 1 \
+--dim_ff 32 \
+--rho_max 0.99 \
+--epochs 200 \
+--batch_size 64 \
+--lr 1e-4 \
+--lyap_weight 0.0 \
+--gain_weight 1e-4 \
+--grad_clip 1.0
+
+
+--simulate pendulum \
+--num_traj 100 \
+--traj_len 400 \
+--dt 0.02 \
+--physical_model pendulum \
+--feature_window 24 \
+--patch_len 4 \
+--d_model 32 \
+--num_heads 2 \
+--num_layers 1 \
+--dim_ff 64 \
+--rho_max 0.98 \
+--epochs 400 \
+--batch_size 32 \
+--lr 5e-5 \
+--lyap_weight 0.0 \
+--gain_weight 1e-3 \
+--grad_clip 0.5
+
+
+
+--simulate vdp \
+--num_traj 100 \
+--traj_len 500 \
+--dt 0.01 \
+--physical_model identity \
+--feature_window 32 \
+--patch_len 4 \
+--d_model 32 \
+--num_heads 2 \
+--num_layers 2 \
+--dim_ff 64 \
+--rho_max 0.97 \
+--epochs 500 \
+--batch_size 16 \
+--lr 3e-5 \
+--lyap_weight 0.0 \
+--gain_weight 1e-3 \
+--grad_clip 0.5
+
+
+--simulate duffing \
+--num_traj 100 \
+--traj_len 500 \
+--dt 0.01 \
+--physical_model identity \
+--feature_window 32 \
+--patch_len 4 \
+--d_model 32 \
+--num_heads 2 \
+--num_layers 2 \
+--dim_ff 64 \
+--rho_max 0.96 \
+--epochs 600 \
+--batch_size 16 \
+--lr 3e-5 \
+--lyap_weight 0.0 \
+--gain_weight 1e-3 \
+--grad_clip 0.5
+
+
+
+--simulate lorenz \
+--num_traj 200 \
+--traj_len 800 \
+--dt 0.005 \
+--physical_model lorenz \
+--feature_window 48 \
+--patch_len 4 \
+--d_model 64 \
+--num_heads 4 \
+--num_layers 2 \
+--dim_ff 128 \
+--rho_max 0.95 \
+--epochs 800 \
+--batch_size 8 \
+--lr 2e-5 \
+--lyap_weight 0.0 \
+--gain_weight 1e-3 \
+--grad_clip 0.25
+
+
+

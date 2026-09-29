@@ -1,0 +1,6 @@
+system,method,method_label,mean_test_mse,std_test_mse,n_seeds
+duffing,gatedssm__lowrank4,DeepKoopNet: gatedssm/lowrank4,6.80023798244e-05,4.90576113771e-05,3
+linear,informer__permode,DeepKoopNet: informer/permode,1.61344972488e-05,5.21563327207e-06,3
+lorenz,informer__lowrank4,DeepKoopNet: informer/lowrank4,0.000199667384379,0.000279980770178,2
+pendulum,patchtst__permode,DeepKoopNet: patchtst/permode,4.52301366446e-05,3.53757256266e-05,3
+vdp,patchtst__permode,DeepKoopNet: patchtst/permode,3.97548295344e-05,2.66588133541e-05,3

@@ -1,0 +1,278 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+
+\title{Running Learnable DeepKoopNet and Applicability to Dynamical Systems}
+\author{Ali Forootani}
+\date{\today}
+
+\begin{document}
+	
+	\maketitle
+	
+	\section{Running the Python Script Without the SLURM Script}
+	
+	The \texttt{.sh} (or \texttt{.sbatch}) script is only a \textbf{job launcher} for the HPC cluster. The Python code itself is completely independent.
+	
+	Therefore, the model can be executed directly via
+	
+	\begin{lstlisting}[language=bash]
+		python deepkoopnet_learnable_kalmannet.py \
+		--data train_filter_data.npz \
+		--backbone gatedssm \
+		--koop_kind permode
+	\end{lstlisting}
+	
+	or simply
+	
+	\begin{lstlisting}[language=bash]
+		python deepkoopnet_learnable_kalmannet.py
+	\end{lstlisting}
+	
+	provided that the script contains reasonable default arguments.
+	
+	Mathematically, there is no difference between running the script directly and submitting it via SLURM.
+	
+	\section{Consequences of Running Without SLURM}
+	
+	The primary differences are practical rather than mathematical.
+	
+	\subsection{No Job Scheduling}
+	
+	The process may terminate if:
+	
+	\begin{itemize}
+		\item the terminal is closed,
+		\item the SSH connection drops,
+		\item the login node kills long-running processes.
+	\end{itemize}
+	
+	\subsection{No Resource Reservation}
+	
+	The cluster will not reserve:
+	
+	\begin{itemize}
+		\item GPUs,
+		\item CPUs,
+		\item memory.
+	\end{itemize}
+	
+	Some HPC centers prohibit running long GPU jobs outside the scheduler.
+	
+	\subsection{No Array Jobs}
+	
+	The previous SLURM script automatically executes
+	
+	\[
+	5\ \text{seeds}
+	\times
+	4\ \text{patch lengths}
+	\times
+	4\ \text{horizons}
+	\times
+	8\ \text{backbones}
+	=
+	640\ \text{experiments}.
+	\]
+	
+	Without SLURM, these experiments would need to be launched manually.
+	
+	\section{Applicability to Dynamical Systems}
+	
+	The proposed Learnable DeepKoopNet can be applied to a broad class of dynamical systems.
+	
+	The only requirement is the availability of a state-space model of the form
+	
+	\begin{equation}
+		x_{k+1}
+		=
+		f(x_k,u_k,w_k),
+	\end{equation}
+	
+	and an observation model
+	
+	\begin{equation}
+		y_k
+		=
+		h(x_k,v_k),
+	\end{equation}
+	
+	where
+	
+	\begin{itemize}
+		\item $x_k$ denotes the system state,
+		\item $y_k$ denotes the observations,
+		\item $u_k$ denotes the control input (optional),
+		\item $w_k$ and $v_k$ denote process and measurement noise.
+	\end{itemize}
+	
+	\section{Suitable Dynamical Systems}
+	
+	The proposed framework is applicable to numerous systems.
+	
+	\subsection{Lorenz System}
+	
+	\begin{align}
+		\dot{x} &= \sigma(y-x), \\
+		\dot{y} &= x(\rho-z)-y, \\
+		\dot{z} &= xy-\beta z.
+	\end{align}
+	
+	\subsection{Van der Pol Oscillator}
+	
+	\begin{equation}
+		\ddot{x}
+		-
+		\mu(1-x^2)\dot{x}
+		+
+		x
+		=
+		0.
+	\end{equation}
+	
+	\subsection{Duffing Oscillator}
+	
+	\begin{equation}
+		\ddot{x}
+		+
+		\delta\dot{x}
+		+
+		\alpha x
+		+
+		\beta x^3
+		=
+		\gamma\cos(\omega t).
+	\end{equation}
+	
+	\subsection{Pendulum}
+	
+	\begin{equation}
+		\ddot{\theta}
+		+
+		\frac{g}{L}\sin\theta
+		=
+		0.
+	\end{equation}
+	
+	\subsection{Additional Systems}
+	
+	\begin{itemize}
+		\item Cart-pole systems,
+		\item Quadrotor dynamics,
+		\item Circular restricted three-body problem (CRTBP),
+		\item Power systems,
+		\item Fluid dynamics,
+		\item Chemical reactors,
+		\item Multi-agent systems.
+	\end{itemize}
+	
+	\section{Systems Favorable for Learnable DeepKoopNet}
+	
+	The proposed framework is expected to perform particularly well for
+	
+	\begin{itemize}
+		\item oscillatory systems,
+		\item periodic systems,
+		\item weakly nonlinear systems,
+		\item systems possessing low-dimensional attractors.
+	\end{itemize}
+	
+	Examples include:
+	
+	\begin{itemize}
+		\item pendulum systems,
+		\item Duffing oscillators,
+		\item Van der Pol oscillators,
+		\item spacecraft orbital dynamics,
+		\item electrical power grids.
+	\end{itemize}
+	
+	\section{Systems Where Other Architectures May Be Preferable}
+	
+	\subsection{DeepNODEFormer}
+	
+	Potentially superior for
+	
+	\begin{itemize}
+		\item irregularly sampled systems,
+		\item continuous-time biological systems,
+		\item medical trajectories.
+	\end{itemize}
+	
+	\subsection{DeepLiquidFormer}
+	
+	Potentially superior for
+	
+	\begin{itemize}
+		\item rapidly changing environments,
+		\item adaptive systems,
+		\item strongly time-varying dynamics.
+	\end{itemize}
+	
+	\section{Potential Benchmark Study}
+	
+	A comprehensive benchmark could be constructed using:
+	
+	\begin{enumerate}
+		\item Lorenz system,
+		\item Duffing oscillator,
+		\item Van der Pol oscillator,
+		\item Pendulum,
+		\item Cart-pole,
+		\item Quadrotor,
+		\item CRTBP,
+		\item Kuramoto oscillators.
+	\end{enumerate}
+	
+	The following methods could be compared:
+	
+	\begin{itemize}
+		\item Kalman Filter (KF),
+		\item Extended Kalman Filter (EKF),
+		\item Unscented Kalman Filter (UKF),
+		\item KalmanNet,
+		\item Learnable DeepKoopNet,
+		\item DeepNODENet,
+		\item DeepLiquidNet.
+	\end{itemize}
+	
+	\section{Important Caveat}
+	
+	Learnable DeepKoopNet is fundamentally a \textbf{filtering framework}. Consequently, it cannot be directly applied to arbitrary forecasting datasets such as
+	
+	\begin{itemize}
+		\item electricity demand,
+		\item weather forecasting,
+		\item cryptocurrency prices.
+	\end{itemize}
+	
+	The framework requires access to
+	
+	\[
+	\{x_t,y_t\},
+	\]
+	
+	where
+	
+	\begin{itemize}
+		\item $x_t$ denotes the true system states,
+		\item $y_t$ denotes noisy measurements.
+	\end{itemize}
+	
+	It cannot be directly trained from a pure forecasting formulation
+	
+	\[
+	\text{past observations}
+	\longrightarrow
+	\text{future observations}.
+	\]
+	
+	Therefore, simulated dynamical systems or datasets containing both hidden states and measurements are required, exactly as in the original KalmanNet framework.
+	
+\end{document}

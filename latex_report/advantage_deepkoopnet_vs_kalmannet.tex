@@ -1,0 +1,569 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{mathtools}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{thmtools}
+\usepackage{xcolor}
+\usepackage{nameref}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{remark}{Remark}
+\newtheorem{corollary}{Corollary}
+\newtheorem{proposition}{Proposition}
+\newtheorem{assumption}{Assumption}
+\newtheorem{definition}{Definition}
+\begin{document}
+	
+
+	\subsection{Advantages of DeepKoopNet over GRU-KalmanNet}
+	\label{subsec:deepkoopnet_advantages}
+	
+	DeepKoopNet retains the model-based Kalman prediction--correction structure
+	while introducing an explicit and spectrally controlled latent dynamical
+	operator. This provides several advantages over the GRU-KalmanNet baseline,
+	whose latent temporal representation is implicitly embedded in recurrent
+	hidden-state dynamics.
+	
+	Let the model-based prediction and innovation be given by
+	\begin{equation}
+		\hat{x}_{t}^{-}
+		=
+		f\left(\hat{x}_{t-1}^{+},u_t\right),
+	\end{equation}
+	\begin{equation}
+		\hat{y}_{t}^{-}
+		=
+		h\left(\hat{x}_{t}^{-}\right),
+	\end{equation}
+	and
+	\begin{equation}
+		\nu_t
+		=
+		y_t-\hat{y}_{t}^{-}.
+	\end{equation}
+	
+	Both GRU-KalmanNet and DeepKoopNet employ a learned correction of the form
+	\begin{equation}
+		\hat{x}_{t}^{+}
+		=
+		\hat{x}_{t}^{-}
+		+
+		\eta K_t \nu_t,
+	\end{equation}
+	where $K_t$ denotes the learned Kalman-like gain and $\eta$ is a damping
+	coefficient. The main difference therefore lies in how the latent temporal
+	representation used to infer $K_t$ is constructed.
+	
+	\paragraph{1) Explicit latent dynamical operator.}
+	In GRU-KalmanNet, temporal dependencies are represented implicitly through
+	the recurrent mapping
+	\begin{equation}
+		h_t
+		=
+		\mathcal{G}_{\theta}
+		\left(
+		h_{t-1},
+		\phi_t
+		\right),
+	\end{equation}
+	where $\phi_t$ denotes the feature vector constructed from innovations,
+	state differences, and prediction errors.
+	
+	In contrast, DeepKoopNet separates feature extraction from latent dynamics.
+	Given a temporal backbone $\mathcal{E}_{\theta}$,
+	\begin{equation}
+		z_t
+		=
+		\mathcal{E}_{\theta}
+		\left(
+		\Phi_t
+		\right),
+	\end{equation}
+	the latent representation is explicitly propagated through a learnable
+	Koopman operator,
+	\begin{equation}
+		\widetilde{z}_t
+		=
+		\mathcal{K}_{\theta} z_t.
+	\end{equation}
+	Hence, DeepKoopNet decomposes the estimation mechanism into
+	\begin{equation}
+		\boxed{
+			\text{temporal representation}
+			\rightarrow
+			\text{latent dynamics}
+			\rightarrow
+			\text{gain estimation}
+		}.
+	\end{equation}
+	This separation makes the latent dynamical component directly accessible
+	for analysis and regularization.
+	
+	\paragraph{2) Direct eigenvalue control.}
+	The Koopman operator is parameterized as
+	\begin{equation}
+		\mathcal{K}_{\theta}
+		=
+		Q
+		\Lambda
+		Q^{\top},
+	\end{equation}
+	where
+	\begin{equation}
+		Q^{\top}Q = I,
+	\end{equation}
+	and
+	\begin{equation}
+		\Lambda
+		=
+		\operatorname{diag}
+		\left(
+		\lambda_1,\ldots,\lambda_{d_z}
+		\right).
+	\end{equation}
+	
+	Each eigenvalue is constrained according to
+	\begin{equation}
+		\lambda_i
+		=
+		\rho_{\min}
+		+
+		\left(
+		\rho_{\max}-\rho_{\min}
+		\right)
+		\sigma(r_i),
+	\end{equation}
+	where $\sigma(\cdot)$ denotes the sigmoid function. Therefore,
+	\begin{equation}
+		\rho_{\min}
+		\leq
+		\lambda_i
+		\leq
+		\rho_{\max}.
+	\end{equation}
+	
+	For $\rho_{\max}<1$, the latent operator satisfies
+	\begin{equation}
+		\rho\left(\mathcal{K}_{\theta}\right)
+		=
+		\max_i |\lambda_i|
+		\leq
+		\rho_{\max}
+		<
+		1,
+	\end{equation}
+	which gives direct control over the spectral stability of the latent
+	dynamics.
+	
+	Such a constraint is not naturally available in a conventional GRU,
+	where the effective dynamics arise from nonlinear gate interactions and
+	time-varying hidden-state Jacobians.
+	
+	\paragraph{3) Modal interpretability.}
+	The eigendecomposition
+	\begin{equation}
+		\mathcal{K}_{\theta}
+		=
+		Q
+		\Lambda
+		Q^{\top}
+	\end{equation}
+	provides a modal representation of the learned latent dynamics.
+	
+	For the $i$-th mode,
+	\begin{equation}
+		z_{t+1}^{(i)}
+		=
+		\lambda_i z_t^{(i)}.
+	\end{equation}
+	
+	Therefore, the magnitude of $\lambda_i$ directly characterizes the temporal
+	persistence of the corresponding latent mode. For example,
+	\begin{equation}
+		|\lambda_i| \approx 1
+	\end{equation}
+	corresponds to a slowly decaying and persistent latent component, whereas
+	a smaller value of $|\lambda_i|$ describes a faster decaying component.
+	
+	This interpretation is significantly more transparent than GRU hidden-state
+	dynamics, whose temporal memory is distributed over nonlinear recurrent
+	gates and weight matrices.
+	
+	\paragraph{4) Explicit spectral diagnostics.}
+	The learned Koopman operator enables direct evaluation of several dynamical
+	quantities, including
+	\begin{equation}
+		\rho(\mathcal{K}_{\theta})
+		=
+		\max_i
+		\left|
+		\lambda_i
+		\right|,
+	\end{equation}
+	the singular values
+	\begin{equation}
+		\sigma_i(\mathcal{K}_{\theta}),
+	\end{equation}
+	the induced operator norm
+	\begin{equation}
+		\left\|
+		\mathcal{K}_{\theta}
+		\right\|_2,
+	\end{equation}
+	and the Frobenius norm
+	\begin{equation}
+		\left\|
+		\mathcal{K}_{\theta}
+		\right\|_F.
+	\end{equation}
+	
+	Consequently, DeepKoopNet provides not only prediction errors but also
+	diagnostic information regarding the learned latent dynamics. Such spectral
+	quantities are not directly defined for the recurrent hidden-state mechanism
+	of GRU-KalmanNet.
+	
+	\paragraph{5) Spectral regularization during training.}
+	DeepKoopNet can additionally incorporate an eigenvalue regularization term,
+	for example
+	\begin{equation}
+		\mathcal{L}_{\mathrm{eig}}
+		=
+		\frac{1}{d_z}
+		\sum_{i=1}^{d_z}
+		\left(
+		|\lambda_i|
+		-
+		\rho_{\mathrm{target}}
+		\right)^2.
+	\end{equation}
+	
+	The resulting training objective can be expressed as
+	\begin{equation}
+		\mathcal{L}
+		=
+		\mathcal{L}_{\mathrm{state}}
+		+
+		\gamma_{K}
+		\mathcal{L}_{\mathrm{gain}}
+		+
+		\gamma_{\lambda}
+		\mathcal{L}_{\mathrm{eig}},
+	\end{equation}
+	where $\gamma_K$ and $\gamma_{\lambda}$ control the gain and spectral
+	regularization terms, respectively.
+	
+	Even when $\gamma_{\lambda}=0$, the bounded eigenvalue parameterization
+	still ensures
+	\begin{equation}
+		|\lambda_i|
+		\leq
+		\rho_{\max}.
+	\end{equation}
+	Hence, the structural spectral constraint is maintained independently of
+	the optional eigenvalue-target loss.
+	
+	\paragraph{6) Controlled contraction of the Koopman block.}
+	Since the implemented Koopman operator is orthogonally diagonalizable,
+	\begin{equation}
+		\left\|
+		\mathcal{K}_{\theta}
+		\right\|_2
+		=
+		\max_i |\lambda_i|.
+	\end{equation}
+	
+	Therefore, for any two latent representations $z_1$ and $z_2$,
+	\begin{align}
+		\left\|
+		\mathcal{K}_{\theta}z_1
+		-
+		\mathcal{K}_{\theta}z_2
+		\right\|_2
+		&=
+		\left\|
+		\mathcal{K}_{\theta}
+		(z_1-z_2)
+		\right\|_2
+		\\
+		&\leq
+		\left\|
+		\mathcal{K}_{\theta}
+		\right\|_2
+		\left\|
+		z_1-z_2
+		\right\|_2
+		\\
+		&\leq
+		\rho_{\max}
+		\left\|
+		z_1-z_2
+		\right\|_2.
+	\end{align}
+	
+	Thus, when $\rho_{\max}<1$, the Koopman transformation itself is
+	contractive. It should be emphasized that this property applies directly
+	to the Koopman block and does not by itself imply global contraction of the
+	complete nonlinear closed-loop estimator.
+	
+	\paragraph{7) Structured low-rank spectral parameterization.}
+	The low-rank DeepKoopNet variant does not construct a rank-deficient
+	Koopman matrix. Instead, it parameterizes the eigenvalue profile through
+	\begin{equation}
+		r_{\lambda}
+		=
+		\beta + Bc,
+	\end{equation}
+	followed by
+	\begin{equation}
+		\lambda_i
+		=
+		\rho_{\min}
+		+
+		(\rho_{\max}-\rho_{\min})
+		\sigma
+		\left(
+		r_{\lambda,i}
+		\right).
+	\end{equation}
+	
+	Consequently, all latent dimensions retain nonzero dynamical modes while the
+	eigenvalue structure is represented using a lower-dimensional parameterization.
+	This avoids the nullspace collapse that may arise when the Koopman matrix
+	itself is directly forced to be rank deficient.
+	
+	\paragraph{8) Backbone flexibility.}
+	DeepKoopNet is not tied to a single temporal representation mechanism.
+	The current framework supports several backbone families, including
+	\begin{equation}
+		\{
+		\text{DLinear},
+		\text{SSM},
+		\text{GatedSSM},
+		\text{PatchTST},
+		\text{Autoformer},
+		\text{Informer},
+		\text{iTransformer},
+		\text{TimesNet}
+		\}.
+	\end{equation}
+	
+	Accordingly, the framework can combine the inductive bias of different
+	time-series representations with the same explicitly controlled latent
+	dynamical operator.
+	
+	\paragraph{9) Preservation of model-based estimation structure.}
+	Importantly, DeepKoopNet does not replace the physical state-space model with
+	a fully black-box predictor. The model prediction
+	\begin{equation}
+		\hat{x}_t^{-}
+		=
+		f
+		\left(
+		\hat{x}_{t-1}^{+},u_t
+		\right)
+	\end{equation}
+	and measurement mapping
+	\begin{equation}
+		\hat{y}_t^{-}
+		=
+		h
+		\left(
+		\hat{x}_t^{-}
+		\right)
+	\end{equation}
+	are retained.
+	
+	The learned network primarily determines how the innovation
+	\begin{equation}
+		\nu_t
+		=
+		y_t-\hat{y}_t^{-}
+	\end{equation}
+	should modify the model-based prediction. DeepKoopNet therefore combines
+	\begin{equation}
+		\boxed{
+			\text{physical prior}
+			+
+			\text{learned latent dynamics}
+			+
+			\text{Kalman-style correction}
+		}.
+	\end{equation}
+	
+	\paragraph{10) Mechanistic explanation for improved estimation performance.}
+	For a GRU-based representation,
+	\begin{equation}
+		h_t
+		=
+		F_{\theta}
+		\left(
+		h_{t-1},\phi_t
+		\right),
+	\end{equation}
+	small perturbations approximately satisfy
+	\begin{equation}
+		\delta h_t
+		\approx
+		J_{F_{\theta},t}
+		\delta h_{t-1},
+	\end{equation}
+	and therefore
+	\begin{equation}
+		\delta h_T
+		\approx
+		\left(
+		\prod_{t=1}^{T}
+		J_{F_{\theta},t}
+		\right)
+		\delta h_0.
+	\end{equation}
+	
+	Hence, stability depends on a product of state-dependent nonlinear
+	Jacobians.
+	
+	In DeepKoopNet, the explicit Koopman transformation instead satisfies
+	\begin{equation}
+		\widetilde{z}_t
+		=
+		\mathcal{K}_{\theta} z_t,
+	\end{equation}
+	with
+	\begin{equation}
+		\left\|
+		\mathcal{K}_{\theta}
+		\right\|_2
+		\leq
+		\rho_{\max}.
+	\end{equation}
+	
+	This provides a controlled latent transformation between temporal feature
+	extraction and gain estimation. The resulting architectural decomposition
+	may improve robustness by preventing excessively amplified latent modes and
+	by imposing a structured dynamical inductive bias.
+	
+	\begin{remark}
+		The preceding properties should not be interpreted as a theoretical guarantee
+		that DeepKoopNet must outperform GRU-KalmanNet for every dynamical system.
+		Rather, they provide a mechanistic explanation for the observed empirical
+		behavior. DeepKoopNet retains the same model-based prediction--correction
+		principle while introducing an explicitly parameterized, spectrally bounded,
+		and diagnostically accessible latent operator. Therefore, improvements in
+		estimation accuracy can be studied together with the spectral properties of
+		the learned latent dynamics rather than being attributed solely to an
+		unstructured recurrent hidden representation.
+	\end{remark}
+	
+	\begin{table}[t]
+		\centering
+		\caption{Structural comparison between GRU-KalmanNet and DeepKoopNet.}
+		\label{tab:deepkoop_gru_advantages}
+		\begin{tabular}{lcc}
+			\hline
+			\textbf{Property}
+			&
+			\textbf{GRU-KalmanNet}
+			&
+			\textbf{DeepKoopNet}
+			\\
+			\hline
+			Physical state-space model
+			&
+			\checkmark
+			&
+			\checkmark
+			\\
+			
+			Innovation-based correction
+			&
+			\checkmark
+			&
+			\checkmark
+			\\
+			
+			Learned Kalman-like gain
+			&
+			\checkmark
+			&
+			\checkmark
+			\\
+			
+			Explicit latent operator
+			&
+			--
+			&
+			\checkmark
+			\\
+			
+			Explicit eigenvalues
+			&
+			--
+			&
+			\checkmark
+			\\
+			
+			Spectral-radius control
+			&
+			Indirect
+			&
+			Direct
+			\\
+			
+			Mode-wise interpretation
+			&
+			Limited
+			&
+			\checkmark
+			\\
+			
+			Eigenvalue regularization
+			&
+			--
+			&
+			\checkmark
+			\\
+			
+			Singular-value diagnostics
+			&
+			--
+			&
+			\checkmark
+			\\
+			
+			Operator-norm diagnostics
+			&
+			--
+			&
+			\checkmark
+			\\
+			
+			Multiple temporal backbones
+			&
+			--
+			&
+			\checkmark
+			\\
+			
+			Representation/dynamics separation
+			&
+			Limited
+			&
+			\checkmark
+			\\
+			\hline
+		\end{tabular}
+	\end{table}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+\end{document}

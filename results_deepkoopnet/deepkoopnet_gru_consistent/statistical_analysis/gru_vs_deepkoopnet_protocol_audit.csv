@@ -1,0 +1,16 @@
+field,gru_unique_values,deepkoop_unique_values,values_match
+config_num_traj,15,15,True
+config_traj_len,512,512,True
+config_dt,0.02,0.02,True
+config_obs_noise,0.05,0.05,True
+config_process_noise,0.001,0.001,True
+config_train_frac,0.8,0.8,True
+config_batch_size,128,128,True
+config_lr,0.001,0.001,True
+config_weight_decay,1e-05,1e-05,True
+config_use_minmax_scaling,True,True,True
+config_epochs,1000,1000,True
+config_gain_weight,0.001,0.001,True
+config_grad_clip,0.5,0.5,True
+config_d_model,8,8,True
+config_num_layers,1,1,True

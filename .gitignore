@@ -1,0 +1,7 @@
+results_deepkoopnet/*
+!results_deepkoopnet/*.csv
+!results_deepkoopnet/*.py
+results_deepkoopnet/**
+!results_deepkoopnet/**/
+!results_deepkoopnet/**/*.csv
+!results_deepkoopnet/**/*.py

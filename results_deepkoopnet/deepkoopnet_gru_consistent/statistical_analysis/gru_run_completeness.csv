@@ -1,0 +1,16 @@
+system,seed,method,model_type,hidden_dim,gru_layers,observed_count,complete_count,run_dirs,status
+duffing,12,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/duffing/model_gru_hidden_8_layers_1_seed_12,complete
+duffing,122,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/duffing/model_gru_hidden_8_layers_1_seed_122,complete
+duffing,1254,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/duffing/model_gru_hidden_8_layers_1_seed_1254,complete
+linear,12,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/linear/model_gru_hidden_8_layers_1_seed_12,complete
+linear,122,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/linear/model_gru_hidden_8_layers_1_seed_122,complete
+linear,1254,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/linear/model_gru_hidden_8_layers_1_seed_1254,complete
+lorenz,12,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/lorenz/model_gru_hidden_8_layers_1_seed_12,complete
+lorenz,122,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/lorenz/model_gru_hidden_8_layers_1_seed_122,complete
+lorenz,1254,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/lorenz/model_gru_hidden_8_layers_1_seed_1254,complete
+pendulum,12,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/pendulum/model_gru_hidden_8_layers_1_seed_12,complete
+pendulum,122,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/pendulum/model_gru_hidden_8_layers_1_seed_122,complete
+pendulum,1254,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/pendulum/model_gru_hidden_8_layers_1_seed_1254,complete
+vdp,12,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/vdp/model_gru_hidden_8_layers_1_seed_12,complete
+vdp,122,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/vdp/model_gru_hidden_8_layers_1_seed_122,complete
+vdp,1254,gru_h8_l1,gru,8,1,1,1,/home/forootani/Documents/Koopformer/DeepKoopNet/results_deepkoopnet/deepkoopnet_gru_consistent/vdp/model_gru_hidden_8_layers_1_seed_1254,complete

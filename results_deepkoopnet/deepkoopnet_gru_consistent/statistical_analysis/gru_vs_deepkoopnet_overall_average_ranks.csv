@@ -1,0 +1,30 @@
+model_type,method,method_label,average_rank,rank_std,median_rank,n_blocks,mean_test_mse,geometric_mean_ratio_to_best,mean_rank_across_system_means,system_wins,systems_top3,n_systems
+deepkoopnet,patchtst__scalar,DeepKoopNet: patchtst/scalar,7.5,4.25621717202,8,14,0.00181824543537,2.46608400832,5,0,2,5
+deepkoopnet,patchtst__permode,DeepKoopNet: patchtst/permode,8,5.69460897943,9,15,0.00349408780722,2.5866770678,6,2,3,5
+deepkoopnet,patchtst__mlp,DeepKoopNet: patchtst/mlp,9.86666666667,7.91803246364,8,15,0.00171415564791,4.16280628928,9,0,1,5
+deepkoopnet,patchtst__lowrank4,DeepKoopNet: patchtst/lowrank4,10.3333333333,6.20675515256,11,15,0.0030837481682,2.97761507124,6.8,0,1,5
+deepkoopnet,informer__permode,DeepKoopNet: informer/permode,10.9333333333,5.70045946352,10,15,0.00328663710981,3.47555920576,8.6,1,1,5
+deepkoopnet,informer__scalar,DeepKoopNet: informer/scalar,11.5333333333,6.45718499776,10,15,0.00125100836679,2.9765976417,7,0,1,5
+deepkoopnet,itransformer__scalar,DeepKoopNet: itransformer/scalar,11.8,7.43735744161,13,15,0.00700260142679,10.2290781131,13.6,0,0,5
+deepkoopnet,gatedssm__lowrank4,DeepKoopNet: gatedssm/lowrank4,12.6666666667,6.67261639268,11,15,0.00284399359263,4.89920828064,13.2,1,1,5
+deepkoopnet,itransformer__lowrank4,DeepKoopNet: itransformer/lowrank4,13.2142857143,7.32937788764,16,14,0.00354725133704,8.79156864024,14.4,0,0,5
+deepkoopnet,itransformer__mlp,DeepKoopNet: itransformer/mlp,13.4285714286,7.36639235065,10.5,14,0.00381866273912,6.15702290349,15,0,0,5
+deepkoopnet,itransformer__permode,DeepKoopNet: itransformer/permode,13.5333333333,8.3739960308,13,15,0.00724416056645,12.9351168539,18.2,0,0,5
+deepkoopnet,informer__lowrank4,DeepKoopNet: informer/lowrank4,13.9285714286,8.0904909589,12.5,14,0.000181566171128,3.18627191924,14.2,1,1,5
+deepkoopnet,informer__mlp,DeepKoopNet: informer/mlp,14.0666666667,7.07578028677,13,15,0.00897026454207,5.22548358471,15,0,0,5
+deepkoopnet,gatedssm__scalar,DeepKoopNet: gatedssm/scalar,14.2,6.37181292883,16,15,0.00438899736446,4.55901819356,13.8,0,0,5
+gru,gru_h8_l1,"GRU-KalmanNet (h=8, L=1)",14.2666666667,7.62951661703,17,15,0.00603460839175,5.80831060015,15.2,0,1,5
+deepkoopnet,dlinear__lowrank4,DeepKoopNet: dlinear/lowrank4,15.2857142857,10.1407674678,17,14,0.000954477037949,4.34596704513,14,0,2,5
+deepkoopnet,timesnet__permode,DeepKoopNet: timesnet/permode,15.9285714286,11.5789217361,17.5,14,0.00141157534832,7.83318210985,18.2,0,0,5
+deepkoopnet,gatedssm__mlp,DeepKoopNet: gatedssm/mlp,16,8.72598745947,14,15,0.004116300325,5.24456254974,17.8,0,0,5
+deepkoopnet,gatedssm__permode,DeepKoopNet: gatedssm/permode,16.1333333333,7.35688857628,17,15,0.00896976318072,5.32967842111,17,0,0,5
+deepkoopnet,timesnet__scalar,DeepKoopNet: timesnet/scalar,16.4285714286,10.7825663116,18,14,0.00166068602374,10.6850675167,20.2,0,0,5
+deepkoopnet,dlinear__mlp,DeepKoopNet: dlinear/mlp,17,8.30662386292,17,15,0.00094863811931,5.57179102365,17.8,0,1,5
+deepkoopnet,timesnet__lowrank4,DeepKoopNet: timesnet/lowrank4,17.2142857143,9.79150787027,21,14,0.00141106475766,6.1762600969,18,0,0,5
+deepkoopnet,autoformer__permode,DeepKoopNet: autoformer/permode,17.4666666667,7.18994006201,19,15,0.00332418338915,5.58311104265,16.8,0,0,5
+deepkoopnet,dlinear__permode,DeepKoopNet: dlinear/permode,18.7142857143,10.5424312729,24,14,0.00577060383249,13.4415595995,24,0,0,5
+deepkoopnet,autoformer__mlp,DeepKoopNet: autoformer/mlp,18.7692307692,5.26234811584,20,13,0.0013586666844,5.02611482673,15.6,0,0,5
+deepkoopnet,autoformer__lowrank4,DeepKoopNet: autoformer/lowrank4,18.7857142857,6.24103752997,20.5,14,0.00322975926721,6.25952483213,19,0,0,5
+deepkoopnet,dlinear__scalar,DeepKoopNet: dlinear/scalar,18.8666666667,7.89092305543,21,15,0.00521476086366,7.15016801016,21,0,0,5
+deepkoopnet,autoformer__scalar,DeepKoopNet: autoformer/scalar,19.4,5.87731717222,20,15,0.00165219832027,7.13702041546,20.2,0,0,5
+deepkoopnet,timesnet__mlp,DeepKoopNet: timesnet/mlp,20.2857142857,8.11862598671,24,14,0.0034956131098,6.09570612475,20.4,0,0,5

@@ -1,0 +1,3 @@
+scope,n_complete_blocks,n_methods,friedman_chi2,friedman_df,friedman_p,kendall_w,iman_davenport_f,iman_davenport_df1,iman_davenport_df2,iman_davenport_p,reject_equal_performance
+factor_backbone,15,7,21.7428571429,6,0.00134786149258,0.241587301587,4.45960652993,6,84,0.000577024396834,True
+factor_koop_kind,15,4,1.4,3,0.705534731204,0.0311111111111,0.449541284404,3,42,0.718941319967,False
