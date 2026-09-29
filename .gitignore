@@ -5,3 +5,4 @@ results_deepkoopnet/**
 !results_deepkoopnet/**/
 !results_deepkoopnet/**/*.csv
 !results_deepkoopnet/**/*.py
+results_deepkoopnet/deepkoopnet_ablation_sing_cont/statistical_analysis/epoch_curves_aggregated_across_seeds.csv
