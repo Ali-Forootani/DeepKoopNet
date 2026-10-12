@@ -1,0 +1,6 @@
+system,system_latex,backbone,backbone_latex,koop_kind,koop_kind_latex,final_test_mse_mean,final_test_mse_std,final_test_mse_mean_pm_std,configuration_rank
+linear,Linear,informer,\informer,permode,\texttt{permode},1.61345e-05,5.22e-06,1.613450e-05 ± 5.22e-06,1.0
+pendulum,Pendulum,patchtst,\patchtst,permode,\texttt{permode},4.523014e-05,3.54e-05,4.523014e-05 ± 3.54e-05,1.0
+vdp,Van der Pol,patchtst,\patchtst,permode,\texttt{permode},3.975483e-05,2.67e-05,3.975483e-05 ± 2.67e-05,1.0
+duffing,Duffing,gatedssm,\gatedssm,lowrank4,\texttt{lowrank4},6.800238e-05,4.91e-05,6.800238e-05 ± 4.91e-05,1.0
+lorenz,Lorenz,informer,\informer,lowrank4,\texttt{lowrank4},0.0001996674,0.00028,1.996674e-04 ± 2.80e-04,1.0
