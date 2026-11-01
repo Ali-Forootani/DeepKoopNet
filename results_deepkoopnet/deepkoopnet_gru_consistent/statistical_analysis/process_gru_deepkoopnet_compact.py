@@ -43,7 +43,7 @@ BACKBONE_LATEX = {
 }
 KOOP_LATEX = {
     "scalar": r"\texttt{scalar}", "permode": r"\texttt{permode}",
-    "mlp": r"\texttt{mlp}", "lowrank4": r"\texttt{lowrank4}",
+    "mlp": r"\texttt{mlp}", "lowrank4": r"\texttt{lowrank}",
 }
 
 

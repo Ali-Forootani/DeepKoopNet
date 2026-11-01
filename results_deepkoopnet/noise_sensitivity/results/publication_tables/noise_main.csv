@@ -1,0 +1,3 @@
+noise,n_systems,n_pairs,mean_system_improvement_pct,std_system_improvement_pct,geometric_mse_ratio,geometric_ratio_reduction_pct,wins,system_mean_wins
+0.1,5,15,67.64626421301476,29.317377231795984,0.22172999757540923,77.82700024245908,14,5
+0.2,5,15,54.248903184294946,23.228477902221684,0.612906245807213,38.7093754192787,12,5

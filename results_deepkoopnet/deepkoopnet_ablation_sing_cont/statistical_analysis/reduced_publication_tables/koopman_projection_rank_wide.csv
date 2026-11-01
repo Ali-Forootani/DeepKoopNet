@@ -1,4 +1,4 @@
-system_latex,\texttt{scalar},\texttt{permode},\texttt{mlp},\texttt{lowrank4}
+system_latex,\texttt{scalar},\texttt{permode},\texttt{mlp},\texttt{lowrank}
 Duffing,15.429,16.429,15.857,10.286
 Linear,12.714,13.857,15.000,16.429
 Lorenz,12.429,18.143,17.143,10.286

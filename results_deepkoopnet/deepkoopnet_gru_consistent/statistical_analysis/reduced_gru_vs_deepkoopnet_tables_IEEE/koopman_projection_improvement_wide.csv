@@ -1,0 +1,6 @@
+system_latex,\texttt{scalar},\texttt{permode},\texttt{mlp},\texttt{lowrank}
+Linear,-46.451,-44.245,-51.245,-218.317
+Pendulum,-1755.906,-1606.881,-62.514,-642.096
+Van der Pol,-55.260,-126.951,-75.578,-85.606
+Duffing,-5.970,-4.554,27.921,69.587
+Lorenz,54.360,24.932,31.811,61.776

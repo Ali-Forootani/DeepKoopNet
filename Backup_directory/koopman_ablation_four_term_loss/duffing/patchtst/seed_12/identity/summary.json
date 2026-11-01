@@ -1,0 +1,23 @@
+{
+  "backbone": "patchtst",
+  "best_epoch": 40,
+  "best_val_mse": 7.616655784659088e-05,
+  "loss_mode": "baseline",
+  "operator_norm": 1.0,
+  "parameters": 7675,
+  "seed": 12,
+  "spectral_radius": 1.0,
+  "system": "duffing",
+  "test_count": 5,
+  "test_mae": 0.004781266301870346,
+  "test_mse": 4.053412121720612e-05,
+  "test_physical_mae": 0.010019460320472717,
+  "test_physical_mse": 0.00018164548091590405,
+  "train_count": 21,
+  "train_mae": 0.003958382422015781,
+  "train_mse": 2.597267406859568e-05,
+  "val_count": 4,
+  "val_mae": 0.005892452783882618,
+  "val_mse": 7.616655784659088e-05,
+  "variant": "identity"
+}

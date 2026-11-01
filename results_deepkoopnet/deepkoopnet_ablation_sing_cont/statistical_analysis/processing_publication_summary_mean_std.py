@@ -114,7 +114,7 @@ KOOP_LATEX = {
     "scalar":    r"\texttt{scalar}",
     "permode":   r"\texttt{permode}",
     "mlp":       r"\texttt{mlp}",
-    "lowrank4":  r"\texttt{lowrank4}",
+    "lowrank4":  r"\texttt{lowrank}",
 }
 
 SYSTEM_LATEX = {
@@ -315,11 +315,20 @@ if "final_test_mae_mean_pm_std" in df.columns:
         df["final_test_mae_mean_pm_std"].apply(extract_std)
     )
 
+# ============================================================
+# Spectral radius: mean ± standard deviation
+# ============================================================
 
 if "final_spectral_radius_eig_mean_pm_std" in df.columns:
+
     df["spectral_radius_mean"] = (
         df["final_spectral_radius_eig_mean_pm_std"]
         .apply(extract_mean)
+    )
+
+    df["spectral_radius_std"] = (
+        df["final_spectral_radius_eig_mean_pm_std"]
+        .apply(extract_std)
     )
 
 

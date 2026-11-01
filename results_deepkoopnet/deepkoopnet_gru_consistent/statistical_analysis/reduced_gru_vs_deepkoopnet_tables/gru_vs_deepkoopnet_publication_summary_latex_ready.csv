@@ -1,0 +1,140 @@
+Linear,\dlinear,\texttt{scalar},$2.99\times 10^{-5}\pm 1.87\times 10^{-5}$,$3.91\times 10^{-3}\pm 1.05\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-57.37,--,20
+Linear,\dlinear,\texttt{permode},$2.57\times 10^{-5}\pm 1.40\times 10^{-5}$,$3.68\times 10^{-3}\pm 8.27\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-35.38,--,15
+Linear,\dlinear,\texttt{mlp},$3.52\times 10^{-5}\pm 2.13\times 10^{-5}$,$4.27\times 10^{-3}\pm 1.06\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-85.71,--,23
+Linear,\dlinear,\texttt{lowrank},$2.82\times 10^{-5}\pm 2.19\times 10^{-5}$,$3.77\times 10^{-3}\pm 1.26\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-48.65,--,18
+Linear,\gatedssm,\texttt{scalar},$2.06\times 10^{-5}\pm 8.35\times 10^{-6}$,$3.33\times 10^{-3}\pm 5.57\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-8.74,--,8
+Linear,\gatedssm,\texttt{permode},$4.74\times 10^{-5}\pm 5.28\times 10^{-5}$,$4.26\times 10^{-3}\pm 1.93\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-149.93,--,26
+Linear,\gatedssm,\texttt{mlp},$4.03\times 10^{-5}\pm 3.84\times 10^{-5}$,$4.13\times 10^{-3}\pm 1.50\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-112.43,--,25
+Linear,\gatedssm,\texttt{lowrank},$3.20\times 10^{-5}\pm 2.38\times 10^{-5}$,$3.86\times 10^{-3}\pm 1.09\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-68.51,--,21
+Linear,\patchtst,\texttt{scalar},$2.01\times 10^{-5}\pm 7.66\times 10^{-6}$,$3.46\times 10^{-3}\pm 6.69\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-5.97,--,6
+Linear,\patchtst,\texttt{permode},$2.05\times 10^{-5}\pm 7.35\times 10^{-6}$,$3.50\times 10^{-3}\pm 6.38\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-8.22,--,7
+Linear,\patchtst,\texttt{mlp},$1.91\times 10^{-5}\pm 3.93\times 10^{-6}$,$3.38\times 10^{-3}\pm 3.73\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-0.52,--,3
+Linear,\patchtst,\texttt{lowrank},$1.96\times 10^{-5}\pm 3.49\times 10^{-6}$,$3.41\times 10^{-3}\pm 3.48\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-3.01,--,4
+Linear,\autoformer,\texttt{scalar},$5.83\times 10^{-5}\pm 7.07\times 10^{-5}$,$4.39\times 10^{-3}\pm 2.17\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-207.33,--,27
+Linear,\autoformer,\texttt{permode},$2.58\times 10^{-5}\pm 1.63\times 10^{-5}$,$3.74\times 10^{-3}\pm 9.81\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-35.80,--,16
+Linear,\autoformer,\texttt{mlp},$2.40\times 10^{-5}\pm 8.05\times 10^{-6}$,$3.62\times 10^{-3}\pm 6.62\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-26.43,--,13
+Linear,\autoformer,\texttt{lowrank},$2.51\times 10^{-5}\pm 1.29\times 10^{-5}$,$3.66\times 10^{-3}\pm 9.37\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-32.43,--,14
+Linear,\informer,\texttt{scalar},$1.67\times 10^{-5}\pm 5.81\times 10^{-6}$,$3.17\times 10^{-3}\pm 5.41\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,+11.90,--,2
+Linear,\informer,\texttt{permode},$1.61\times 10^{-5}\pm 5.22\times 10^{-6}$,$3.12\times 10^{-3}\pm 4.96\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,+14.99,--,1
+Linear,\informer,\texttt{mlp},$2.38\times 10^{-5}\pm 1.43\times 10^{-5}$,$3.55\times 10^{-3}\pm 1.00\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-25.24,--,12
+Linear,\informer,\texttt{lowrank},$2.66\times 10^{-4}\pm 4.33\times 10^{-4}$,$5.89\times 10^{-3}\pm 4.95\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-1302.97,--,28
+Linear,\itransformer,\texttt{scalar},$2.13\times 10^{-5}\pm 7.97\times 10^{-6}$,$3.36\times 10^{-3}\pm 5.37\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-12.16,--,9
+Linear,\itransformer,\texttt{permode},$2.16\times 10^{-5}\pm 9.58\times 10^{-6}$,$3.36\times 10^{-3}\pm 6.15\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-14.02,--,10
+Linear,\itransformer,\texttt{mlp},$1.98\times 10^{-5}\pm 4.94\times 10^{-6}$,$3.42\times 10^{-3}\pm 4.61\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-4.57,--,5
+Linear,\itransformer,\texttt{lowrank},$2.28\times 10^{-5}\pm 1.14\times 10^{-5}$,$3.58\times 10^{-3}\pm 7.82\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-20.03,--,11
+Linear,\timesnet,\texttt{scalar},$2.76\times 10^{-5}\pm 1.18\times 10^{-5}$,$3.95\times 10^{-3}\pm 9.94\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-45.49,--,17
+Linear,\timesnet,\texttt{permode},$3.44\times 10^{-5}\pm 1.21\times 10^{-5}$,$4.31\times 10^{-3}\pm 8.30\times 10^{-4}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-81.35,--,22
+Linear,\timesnet,\texttt{mlp},$3.87\times 10^{-5}\pm 1.75\times 10^{-5}$,$4.51\times 10^{-3}\pm 1.15\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-103.82,--,24
+Linear,\timesnet,\texttt{lowrank},$2.90\times 10^{-5}\pm 1.83\times 10^{-5}$,$3.95\times 10^{-3}\pm 1.13\times 10^{-3}$,$1.90\times 10^{-5}\pm 9.52\times 10^{-6}$,-52.61,--,19
+Pendulum,\dlinear,\texttt{scalar},$3.33\times 10^{-4}\pm 3.80\times 10^{-4}$,$9.26\times 10^{-3}\pm 7.07\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-96.76,--,18
+Pendulum,\dlinear,\texttt{permode},$1.61\times 10^{-3}\pm 2.37\times 10^{-3}$,$1.66\times 10^{-2}\pm 1.67\times 10^{-2}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-849.91,--,25
+Pendulum,\dlinear,\texttt{mlp},$4.71\times 10^{-4}\pm 7.82\times 10^{-4}$,$8.94\times 10^{-3}\pm 1.04\times 10^{-2}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-178.79,--,21
+Pendulum,\dlinear,\texttt{lowrank},$2.25\times 10^{-4}\pm 1.89\times 10^{-4}$,$8.05\times 10^{-3}\pm 4.51\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-33.33,--,16
+Pendulum,\gatedssm,\texttt{scalar},$1.69\times 10^{-4}\pm 2.33\times 10^{-4}$,$6.84\times 10^{-3}\pm 5.13\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-0.13,--,14
+Pendulum,\gatedssm,\texttt{permode},$7.93\times 10^{-5}\pm 6.20\times 10^{-5}$,$5.38\times 10^{-3}\pm 2.67\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+53.09,--,5
+Pendulum,\gatedssm,\texttt{mlp},$1.06\times 10^{-4}\pm 1.48\times 10^{-4}$,$5.70\times 10^{-3}\pm 4.26\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+37.19,--,9
+Pendulum,\gatedssm,\texttt{lowrank},$4.33\times 10^{-4}\pm 6.77\times 10^{-4}$,$7.71\times 10^{-3}\pm 6.91\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-155.96,--,19
+Pendulum,\patchtst,\texttt{scalar},$4.53\times 10^{-5}\pm 3.54\times 10^{-5}$,$4.01\times 10^{-3}\pm 2.10\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+73.17,--,2
+Pendulum,\patchtst,\texttt{permode},$4.52\times 10^{-5}\pm 3.54\times 10^{-5}$,$4.01\times 10^{-3}\pm 2.11\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+73.24,--,1
+Pendulum,\patchtst,\texttt{mlp},$7.14\times 10^{-5}\pm 5.87\times 10^{-5}$,$4.91\times 10^{-3}\pm 2.90\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+57.75,--,4
+Pendulum,\patchtst,\texttt{lowrank},$6.47\times 10^{-5}\pm 5.13\times 10^{-5}$,$4.64\times 10^{-3}\pm 2.48\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+61.69,--,3
+Pendulum,\autoformer,\texttt{scalar},$4.70\times 10^{-4}\pm 6.32\times 10^{-4}$,$1.03\times 10^{-2}\pm 7.30\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-178.16,--,20
+Pendulum,\autoformer,\texttt{permode},$1.46\times 10^{-4}\pm 1.55\times 10^{-4}$,$6.63\times 10^{-3}\pm 3.68\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+13.63,--,11
+Pendulum,\autoformer,\texttt{mlp},$1.56\times 10^{-4}\pm 1.76\times 10^{-4}$,$7.13\times 10^{-3}\pm 4.59\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+7.65,--,13
+Pendulum,\autoformer,\texttt{lowrank},$1.53\times 10^{-4}\pm 1.51\times 10^{-4}$,$7.17\times 10^{-3}\pm 4.48\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+9.39,--,12
+Pendulum,\informer,\texttt{scalar},$9.47\times 10^{-5}\pm 8.21\times 10^{-5}$,$5.42\times 10^{-3}\pm 3.10\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+43.97,--,7
+Pendulum,\informer,\texttt{permode},$8.42\times 10^{-5}\pm 7.29\times 10^{-5}$,$5.25\times 10^{-3}\pm 3.05\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+50.17,--,6
+Pendulum,\informer,\texttt{mlp},$1.72\times 10^{-4}\pm 2.23\times 10^{-4}$,$6.42\times 10^{-3}\pm 4.81\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-2.06,--,15
+Pendulum,\informer,\texttt{lowrank},$2.34\times 10^{-4}\pm 3.59\times 10^{-4}$,$6.71\times 10^{-3}\pm 6.16\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-38.45,--,17
+Pendulum,\itransformer,\texttt{scalar},$2.01\times 10^{-2}\pm 3.48\times 10^{-2}$,$3.42\times 10^{-2}\pm 5.48\times 10^{-2}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-11804.77,--,28
+Pendulum,\itransformer,\texttt{permode},$1.81\times 10^{-2}\pm 3.13\times 10^{-2}$,$3.28\times 10^{-2}\pm 5.23\times 10^{-2}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-10604.01,--,27
+Pendulum,\itransformer,\texttt{mlp},$8.50\times 10^{-4}\pm 1.41\times 10^{-3}$,$9.99\times 10^{-3}\pm 1.09\times 10^{-2}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-403.21,--,24
+Pendulum,\itransformer,\texttt{lowrank},$7.04\times 10^{-3}\pm 1.21\times 10^{-2}$,$2.36\times 10^{-2}\pm 3.48\times 10^{-2}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-4065.24,--,26
+Pendulum,\timesnet,\texttt{scalar},$7.24\times 10^{-4}\pm 1.22\times 10^{-3}$,$9.03\times 10^{-3}\pm 1.06\times 10^{-2}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-328.66,--,23
+Pendulum,\timesnet,\texttt{permode},$1.43\times 10^{-4}\pm 1.50\times 10^{-4}$,$6.37\times 10^{-3}\pm 3.45\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+15.64,--,10
+Pendulum,\timesnet,\texttt{mlp},$9.49\times 10^{-5}\pm 7.19\times 10^{-5}$,$5.66\times 10^{-3}\pm 2.36\times 10^{-3}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,+43.87,--,8
+Pendulum,\timesnet,\texttt{lowrank},$6.30\times 10^{-4}\pm 9.74\times 10^{-4}$,$1.12\times 10^{-2}\pm 1.08\times 10^{-2}$,$1.69\times 10^{-4}\pm 2.57\times 10^{-4}$,-272.76,--,22
+Van der Pol,\dlinear,\texttt{scalar},$1.22\times 10^{-4}\pm 7.68\times 10^{-5}$,$5.39\times 10^{-3}\pm 1.55\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-89.68,--,18
+Van der Pol,\dlinear,\texttt{permode},$4.10\times 10^{-4}\pm 2.57\times 10^{-4}$,$8.66\times 10^{-3}\pm 2.04\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-537.83,--,28
+Van der Pol,\dlinear,\texttt{mlp},$2.09\times 10^{-4}\pm 8.11\times 10^{-5}$,$7.09\times 10^{-3}\pm 1.12\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-225.00,--,25
+Van der Pol,\dlinear,\texttt{lowrank},$2.15\times 10^{-4}\pm 1.01\times 10^{-4}$,$7.24\times 10^{-3}\pm 1.73\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-234.07,--,27
+Van der Pol,\gatedssm,\texttt{scalar},$9.43\times 10^{-5}\pm 1.92\times 10^{-5}$,$5.45\times 10^{-3}\pm 2.46\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-46.66,--,14
+Van der Pol,\gatedssm,\texttt{permode},$1.14\times 10^{-4}\pm 5.16\times 10^{-5}$,$5.88\times 10^{-3}\pm 6.58\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-77.41,--,16
+Van der Pol,\gatedssm,\texttt{mlp},$1.39\times 10^{-4}\pm 6.99\times 10^{-5}$,$5.95\times 10^{-3}\pm 1.13\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-116.30,--,22
+Van der Pol,\gatedssm,\texttt{lowrank},$8.69\times 10^{-5}\pm 1.77\times 10^{-5}$,$5.20\times 10^{-3}\pm 3.06\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-35.11,--,11
+Van der Pol,\patchtst,\texttt{scalar},$4.01\times 10^{-5}\pm 2.72\times 10^{-5}$,$3.75\times 10^{-3}\pm 1.23\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,+37.63,--,2
+Van der Pol,\patchtst,\texttt{permode},$3.98\times 10^{-5}\pm 2.67\times 10^{-5}$,$3.69\times 10^{-3}\pm 1.19\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,+38.19,--,1
+Van der Pol,\patchtst,\texttt{mlp},$4.25\times 10^{-5}\pm 3.22\times 10^{-5}$,$3.79\times 10^{-3}\pm 1.33\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,+33.99,--,3
+Van der Pol,\patchtst,\texttt{lowrank},$4.39\times 10^{-5}\pm 2.57\times 10^{-5}$,$3.68\times 10^{-3}\pm 7.04\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,+31.69,--,4
+Van der Pol,\autoformer,\texttt{scalar},$1.23\times 10^{-4}\pm 1.72\times 10^{-5}$,$5.69\times 10^{-3}\pm 4.59\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-91.49,--,19
+Van der Pol,\autoformer,\texttt{permode},$1.22\times 10^{-4}\pm 2.21\times 10^{-5}$,$5.75\times 10^{-3}\pm 6.19\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-89.02,--,17
+Van der Pol,\autoformer,\texttt{mlp},$1.13\times 10^{-4}\pm 4.05\times 10^{-5}$,$5.67\times 10^{-3}\pm 6.73\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-75.46,--,15
+Van der Pol,\autoformer,\texttt{lowrank},$2.11\times 10^{-4}\pm 7.49\times 10^{-5}$,$6.94\times 10^{-3}\pm 1.08\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-228.20,--,26
+Van der Pol,\informer,\texttt{scalar},$5.58\times 10^{-5}\pm 2.69\times 10^{-5}$,$4.03\times 10^{-3}\pm 5.86\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,+13.31,--,5
+Van der Pol,\informer,\texttt{permode},$6.00\times 10^{-5}\pm 2.87\times 10^{-5}$,$4.17\times 10^{-3}\pm 6.86\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,+6.73,--,6
+Van der Pol,\informer,\texttt{mlp},$6.55\times 10^{-5}\pm 4.12\times 10^{-5}$,$4.26\times 10^{-3}\pm 1.15\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-1.89,--,7
+Van der Pol,\informer,\texttt{lowrank},$7.47\times 10^{-5}\pm 1.77\times 10^{-5}$,$4.54\times 10^{-3}\pm 5.33\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-16.10,--,9
+Van der Pol,\itransformer,\texttt{scalar},$8.33\times 10^{-5}\pm 5.76\times 10^{-5}$,$4.69\times 10^{-3}\pm 1.05\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-29.47,--,10
+Van der Pol,\itransformer,\texttt{permode},$9.06\times 10^{-5}\pm 6.08\times 10^{-5}$,$4.79\times 10^{-3}\pm 1.10\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-40.86,--,12
+Van der Pol,\itransformer,\texttt{mlp},$9.40\times 10^{-5}\pm 6.02\times 10^{-5}$,$4.90\times 10^{-3}\pm 1.28\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-46.15,--,13
+Van der Pol,\itransformer,\texttt{lowrank},$7.00\times 10^{-5}\pm 5.14\times 10^{-5}$,$4.25\times 10^{-3}\pm 9.28\times 10^{-4}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-8.81,--,8
+Van der Pol,\timesnet,\texttt{scalar},$1.80\times 10^{-4}\pm 1.46\times 10^{-4}$,$6.03\times 10^{-3}\pm 3.09\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-180.45,--,23
+Van der Pol,\timesnet,\texttt{permode},$1.86\times 10^{-4}\pm 1.49\times 10^{-4}$,$6.20\times 10^{-3}\pm 3.57\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-188.44,--,24
+Van der Pol,\timesnet,\texttt{mlp},$1.27\times 10^{-4}\pm 8.59\times 10^{-5}$,$5.74\times 10^{-3}\pm 2.57\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-98.23,--,20
+Van der Pol,\timesnet,\texttt{lowrank},$1.34\times 10^{-4}\pm 8.94\times 10^{-5}$,$5.79\times 10^{-3}\pm 1.89\times 10^{-3}$,$6.43\times 10^{-5}\pm 6.07\times 10^{-5}$,-108.62,--,21
+Duffing,\dlinear,\texttt{scalar},$2.40\times 10^{-4}\pm 2.12\times 10^{-4}$,$9.03\times 10^{-3}\pm 2.73\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+44.00,--,21
+Duffing,\dlinear,\texttt{permode},$2.77\times 10^{-4}\pm 4.14\times 10^{-4}$,$9.12\times 10^{-3}\pm 8.48\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+35.35,--,22
+Duffing,\dlinear,\texttt{mlp},$1.57\times 10^{-4}\pm 9.74\times 10^{-5}$,$7.49\times 10^{-3}\pm 2.23\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+63.21,--,15
+Duffing,\dlinear,\texttt{lowrank},$7.62\times 10^{-5}\pm 5.56\times 10^{-5}$,$6.12\times 10^{-3}\pm 2.89\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+82.19,--,3
+Duffing,\gatedssm,\texttt{scalar},$1.09\times 10^{-4}\pm 1.11\times 10^{-4}$,$6.18\times 10^{-3}\pm 2.40\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+74.47,--,9
+Duffing,\gatedssm,\texttt{permode},$8.87\times 10^{-5}\pm 6.50\times 10^{-5}$,$5.95\times 10^{-3}\pm 2.31\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+79.28,--,7
+Duffing,\gatedssm,\texttt{mlp},$1.30\times 10^{-4}\pm 7.11\times 10^{-5}$,$6.53\times 10^{-3}\pm 9.26\times 10^{-4}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+69.59,--,11
+Duffing,\gatedssm,\texttt{lowrank},$6.80\times 10^{-5}\pm 4.91\times 10^{-5}$,$5.54\times 10^{-3}\pm 1.92\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+84.11,--,1
+Duffing,\patchtst,\texttt{scalar},$7.89\times 10^{-5}\pm 3.70\times 10^{-5}$,$6.08\times 10^{-3}\pm 1.65\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+81.57,--,4
+Duffing,\patchtst,\texttt{permode},$7.14\times 10^{-5}\pm 3.12\times 10^{-5}$,$5.83\times 10^{-3}\pm 1.45\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+83.31,--,2
+Duffing,\patchtst,\texttt{mlp},$1.17\times 10^{-3}\pm 1.82\times 10^{-3}$,$1.22\times 10^{-2}\pm 9.48\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,-173.82,--,26
+Duffing,\patchtst,\texttt{lowrank},$1.09\times 10^{-4}\pm 6.92\times 10^{-5}$,$6.56\times 10^{-3}\pm 2.34\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+74.49,--,8
+Duffing,\autoformer,\texttt{scalar},$2.95\times 10^{-4}\pm 2.82\times 10^{-4}$,$9.38\times 10^{-3}\pm 4.20\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+31.00,--,24
+Duffing,\autoformer,\texttt{permode},$2.91\times 10^{-4}\pm 2.06\times 10^{-4}$,$1.03\times 10^{-2}\pm 4.79\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+31.93,--,23
+Duffing,\autoformer,\texttt{mlp},$1.84\times 10^{-4}\pm 1.40\times 10^{-4}$,$8.52\times 10^{-3}\pm 4.36\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+56.96,--,18
+Duffing,\autoformer,\texttt{lowrank},$2.15\times 10^{-4}\pm 1.87\times 10^{-4}$,$8.58\times 10^{-3}\pm 3.79\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+49.84,--,19
+Duffing,\informer,\texttt{scalar},$1.76\times 10^{-4}\pm 1.25\times 10^{-4}$,$8.04\times 10^{-3}\pm 3.26\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+58.79,--,17
+Duffing,\informer,\texttt{permode},$1.52\times 10^{-4}\pm 8.94\times 10^{-5}$,$7.84\times 10^{-3}\pm 2.47\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+64.48,--,14
+Duffing,\informer,\texttt{mlp},$1.28\times 10^{-4}\pm 6.41\times 10^{-5}$,$7.24\times 10^{-3}\pm 1.30\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+69.98,--,10
+Duffing,\informer,\texttt{lowrank},$1.39\times 10^{-4}\pm 1.16\times 10^{-4}$,$7.44\times 10^{-3}\pm 3.32\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+67.46,--,13
+Duffing,\itransformer,\texttt{scalar},$8.41\times 10^{-5}\pm 5.06\times 10^{-5}$,$6.06\times 10^{-3}\pm 2.24\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+80.35,--,5
+Duffing,\itransformer,\texttt{permode},$2.26\times 10^{-4}\pm 1.67\times 10^{-4}$,$8.43\times 10^{-3}\pm 4.10\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+47.19,--,20
+Duffing,\itransformer,\texttt{mlp},$8.73\times 10^{-5}\pm 5.05\times 10^{-5}$,$5.95\times 10^{-3}\pm 2.05\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+79.59,--,6
+Duffing,\itransformer,\texttt{lowrank},$1.32\times 10^{-4}\pm 9.72\times 10^{-5}$,$7.58\times 10^{-3}\pm 3.93\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+69.09,--,12
+Duffing,\timesnet,\texttt{scalar},$2.19\times 10^{-3}\pm 3.26\times 10^{-3}$,$1.90\times 10^{-2}\pm 1.96\times 10^{-2}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,-411.97,--,28
+Duffing,\timesnet,\texttt{permode},$2.03\times 10^{-3}\pm 3.34\times 10^{-3}$,$1.82\times 10^{-2}\pm 2.20\times 10^{-2}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,-373.43,--,27
+Duffing,\timesnet,\texttt{mlp},$3.00\times 10^{-4}\pm 2.50\times 10^{-4}$,$1.07\times 10^{-2}\pm 5.76\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+29.93,--,25
+Duffing,\timesnet,\texttt{lowrank},$1.72\times 10^{-4}\pm 2.11\times 10^{-4}$,$8.24\times 10^{-3}\pm 6.37\times 10^{-3}$,$4.28\times 10^{-4}\pm 4.80\times 10^{-4}$,+59.93,--,16
+Lorenz,\dlinear,\texttt{scalar},$2.53\times 10^{-2}\pm 3.83\times 10^{-2}$,$6.18\times 10^{-2}\pm 7.27\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+14.05,--,25
+Lorenz,\dlinear,\texttt{permode},$3.69\times 10^{-2}\pm 5.22\times 10^{-2}$,$7.51\times 10^{-2}\pm 1.05\times 10^{-1}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,-25.17,--,26
+Lorenz,\dlinear,\texttt{mlp},$3.87\times 10^{-3}\pm 6.40\times 10^{-3}$,$1.36\times 10^{-2}\pm 1.81\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+86.88,--,2
+Lorenz,\dlinear,\texttt{lowrank},$5.86\times 10^{-3}\pm 8.29\times 10^{-3}$,$1.68\times 10^{-2}\pm 2.29\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+80.12,--,3
+Lorenz,\gatedssm,\texttt{scalar},$2.16\times 10^{-2}\pm 3.48\times 10^{-2}$,$5.20\times 10^{-2}\pm 7.58\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+26.93,--,21
+Lorenz,\gatedssm,\texttt{permode},$4.45\times 10^{-2}\pm 2.15\times 10^{-2}$,$1.01\times 10^{-1}\pm 5.16\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,-50.95,--,28
+Lorenz,\gatedssm,\texttt{mlp},$2.02\times 10^{-2}\pm 1.75\times 10^{-2}$,$5.01\times 10^{-2}\pm 4.30\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+31.62,--,20
+Lorenz,\gatedssm,\texttt{lowrank},$1.36\times 10^{-2}\pm 2.32\times 10^{-2}$,$2.93\times 10^{-2}\pm 4.54\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+53.89,--,11
+Lorenz,\patchtst,\texttt{scalar},$1.25\times 10^{-2}\pm 1.76\times 10^{-2}$,$3.58\times 10^{-2}\pm 4.93\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+57.78,--,10
+Lorenz,\patchtst,\texttt{permode},$1.73\times 10^{-2}\pm 2.95\times 10^{-2}$,$3.92\times 10^{-2}\pm 6.13\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+41.36,--,18
+Lorenz,\patchtst,\texttt{mlp},$7.27\times 10^{-3}\pm 1.26\times 10^{-2}$,$1.90\times 10^{-2}\pm 3.14\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+75.36,--,7
+Lorenz,\patchtst,\texttt{lowrank},$1.52\times 10^{-2}\pm 2.25\times 10^{-2}$,$3.70\times 10^{-2}\pm 4.28\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+48.53,--,14
+Lorenz,\autoformer,\texttt{scalar},$7.31\times 10^{-3}\pm 1.20\times 10^{-2}$,$2.32\times 10^{-2}\pm 2.81\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+75.20,--,8
+Lorenz,\autoformer,\texttt{permode},$1.60\times 10^{-2}\pm 2.77\times 10^{-2}$,$3.85\times 10^{-2}\pm 6.35\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+45.63,--,15
+Lorenz,\autoformer,\texttt{mlp},$1.62\times 10^{-2}$,$4.13\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+44.96,--,17
+Lorenz,\autoformer,\texttt{lowrank},$2.17\times 10^{-2}\pm 3.07\times 10^{-2}$,$4.24\times 10^{-2}\pm 5.80\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+26.41,--,22
+Lorenz,\informer,\texttt{scalar},$5.91\times 10^{-3}\pm 7.83\times 10^{-3}$,$2.26\times 10^{-2}\pm 2.58\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+79.96,--,4
+Lorenz,\informer,\texttt{permode},$1.61\times 10^{-2}\pm 2.75\times 10^{-2}$,$3.38\times 10^{-2}\pm 5.18\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+45.34,--,16
+Lorenz,\informer,\texttt{mlp},$4.45\times 10^{-2}\pm 3.91\times 10^{-2}$,$1.05\times 10^{-1}\pm 8.35\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,-50.75,--,27
+Lorenz,\informer,\texttt{lowrank},$2.00\times 10^{-4}\pm 2.80\times 10^{-4}$,$3.72\times 10^{-3}\pm 4.18\times 10^{-3}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+99.32,--,1
+Lorenz,\itransformer,\texttt{scalar},$1.47\times 10^{-2}\pm 2.54\times 10^{-2}$,$3.36\times 10^{-2}\pm 5.47\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+50.14,--,13
+Lorenz,\itransformer,\texttt{permode},$1.78\times 10^{-2}\pm 3.05\times 10^{-2}$,$4.32\times 10^{-2}\pm 6.91\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+39.67,--,19
+Lorenz,\itransformer,\texttt{mlp},$2.52\times 10^{-2}\pm 4.20\times 10^{-3}$,$7.25\times 10^{-2}\pm 1.51\times 10^{-3}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+14.71,--,24
+Lorenz,\itransformer,\texttt{lowrank},$1.39\times 10^{-2}\pm 9.49\times 10^{-3}$,$4.23\times 10^{-2}\pm 2.41\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+52.75,--,12
+Lorenz,\timesnet,\texttt{scalar},$6.94\times 10^{-3}\pm 9.81\times 10^{-3}$,$1.63\times 10^{-2}\pm 2.22\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+76.47,--,6
+Lorenz,\timesnet,\texttt{permode},$6.30\times 10^{-3}\pm 8.90\times 10^{-3}$,$1.72\times 10^{-2}\pm 2.30\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+78.65,--,5
+Lorenz,\timesnet,\texttt{mlp},$2.36\times 10^{-2}\pm 3.00\times 10^{-2}$,$6.62\times 10^{-2}\pm 6.93\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+19.89,--,23
+Lorenz,\timesnet,\texttt{lowrank},$8.43\times 10^{-3}\pm 1.19\times 10^{-2}$,$2.34\times 10^{-2}\pm 3.18\times 10^{-2}$,$2.95\times 10^{-2}\pm 2.52\times 10^{-2}$,+71.41,--,9

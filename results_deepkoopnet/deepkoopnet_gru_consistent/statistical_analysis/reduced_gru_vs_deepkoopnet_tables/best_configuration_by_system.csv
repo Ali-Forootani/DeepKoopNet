@@ -1,0 +1,6 @@
+system,system_latex,method,backbone,backbone_latex,koop_kind,koop_kind_latex,final_test_mse_mean,final_test_mse_std,gru_final_test_mse_mean,gru_final_test_mse_std,improvement_percent_from_mean_mse,configuration_rank
+duffing,Duffing,gatedssm__lowrank4,gatedssm,\gatedssm,lowrank4,\texttt{lowrank},6.800237982436859e-05,4.9057611377110425e-05,0.0004280189496057,0.0004802960666557,84.11229692353253,1.0
+linear,Linear,informer__permode,informer,\informer,permode,\texttt{permode},1.6134497248761665e-05,5.21563327206991e-06,1.8979641633147064e-05,9.518472780466233e-06,14.99050635084957,1.0
+lorenz,Lorenz,informer__lowrank4,informer,\informer,lowrank4,\texttt{lowrank},0.0001996673843791,0.0002799807701778,0.0294927308762756,0.0251933869390755,99.32299458732147,1.0
+pendulum,Pendulum,patchtst__permode,patchtst,\patchtst,permode,\texttt{permode},4.523013664462875e-05,3.53757256265915e-05,0.0001689986602286,0.0002567613948194,73.23639336344611,1.0
+vdp,Van der Pol,patchtst__permode,patchtst,\patchtst,permode,\texttt{permode},3.9754829534407086e-05,2.6658813354050304e-05,6.4313830989704e-05,6.068553110993494e-05,38.18618962261565,1.0

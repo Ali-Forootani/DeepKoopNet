@@ -2,5 +2,5 @@ system,system_latex,deepkoop_method,backbone,koop_kind,configuration_latex,gru_t
 linear,Linear,informer__permode,informer,permode,\informer / \texttt{permode},1.898e-05,9.518e-06,1.613e-05,5.216e-06,14.99,2,3,0
 pendulum,Pendulum,patchtst__permode,patchtst,permode,\patchtst / \texttt{permode},1.690e-04,2.568e-04,4.523e-05,3.538e-05,73.24,2,3,0
 vdp,Van der Pol,patchtst__permode,patchtst,permode,\patchtst / \texttt{permode},6.431e-05,6.069e-05,3.975e-05,2.666e-05,38.19,3,3,0
-duffing,Duffing,gatedssm__lowrank4,gatedssm,lowrank4,\gatedssm / \texttt{lowrank4},4.280e-04,4.803e-04,6.800e-05,4.906e-05,84.11,3,3,0
-lorenz,Lorenz,informer__lowrank4,informer,lowrank4,\informer / \texttt{lowrank4},2.949e-02,2.519e-02,1.997e-04,2.800e-04,99.32,2,2,0
+duffing,Duffing,gatedssm__lowrank4,gatedssm,lowrank4,\gatedssm / \texttt{lowrank},4.280e-04,4.803e-04,6.800e-05,4.906e-05,84.11,3,3,0
+lorenz,Lorenz,informer__lowrank4,informer,lowrank4,\informer / \texttt{lowrank},2.949e-02,2.519e-02,1.997e-04,2.800e-04,99.32,2,2,0

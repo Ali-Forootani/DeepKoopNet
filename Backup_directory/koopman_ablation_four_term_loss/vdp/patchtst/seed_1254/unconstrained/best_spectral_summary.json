@@ -1,0 +1,7 @@
+{
+  "frobenius_norm": 2.158468246459961,
+  "latent_dim": 8,
+  "operator_2norm": 0.835913360118866,
+  "spectral_proxy": 0.8216596841812134,
+  "spectral_radius_eig": 0.8216601014137268
+}
