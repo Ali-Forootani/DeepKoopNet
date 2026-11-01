@@ -131,14 +131,14 @@ A layer-normalization module processes this feature vector. A rolling window of 
 The backbone produces a latent feature $h_t\in\mathbb R^d$. A learned Koopman matrix transforms that representation:
 
 $$
- \widetilde h_t=\operatorname{LayerNorm}(\operatorname{Backbone}(\Phi_t)),
+ \widetilde h_t=\mathrm{LayerNorm}(\mathrm{Backbone}(\Phi_t)),
  \qquad z_t=K_\theta\widetilde h_t.
 $$
 
 The update gain comes from a feed-forward network applied to $[z_t,\phi_t]$. The neural gain component is bounded with `0.1 * tanh(...)`; optionally, a learned nominal gain matrix is added:
 
 $$
- K_t=\operatorname{reshape}\!\left(0.1\tanh[G_\theta(z_t,\phi_t)]\right)
+ K_t=\mathrm{reshape}\!\left(0.1\tanh[G_\theta(z_t,\phi_t)]\right)
  +K_{\mathrm{nom}}.
 $$
 
@@ -149,7 +149,7 @@ The $K_{\mathrm{nom}}$ term is omitted when `--no_residual_gain` is specified. I
 The implementation constructs
 
 $$
- K_\theta=Q\,\operatorname{diag}(\lambda_1,\ldots,\lambda_d)\,Q^\top,
+ K_\theta=Q\,\mathrm{diag}(\lambda_1,\ldots,\lambda_d)\,Q^\top,
  \qquad Q^\top Q=I,
 $$
 
@@ -175,10 +175,15 @@ For the benchmark settings, $\rho_{\min}=0.50$ and $\rho_{\max}=0.95$. Thus, the
 The shared comparison implementation uses the objective
 
 $$
- \mathcal L = \underbrace{\operatorname{MSE}(\widehat X,X)}_{\mathcal L_{\mathrm{state}}}
- +\lambda_g\underbrace{\operatorname{mean}(K_t^2)}_{\mathcal L_{\mathrm{gain}}}
- +\lambda_e\underbrace{\operatorname{mean}\big[(|\lambda_i|-\rho_{\mathrm{target}})^2\big]}_{\mathcal L_{\mathrm{eig}}}
- +\lambda_{\mathrm{lyap}}\mathcal L_{\mathrm{lyap}}.
+\begin{aligned}
+\mathcal{L} ={}& \mathcal{L}_{\mathrm{state}}
++ \lambda_g \mathcal{L}_{\mathrm{gain}}
++ \lambda_e \mathcal{L}_{\mathrm{eig}}
++ \lambda_{\mathrm{lyap}} \mathcal{L}_{\mathrm{lyap}}, \\
+\mathcal{L}_{\mathrm{state}} ={}& \mathrm{MSE}(\widehat{X},X), \\
+\mathcal{L}_{\mathrm{gain}} ={}& \mathrm{mean}(K_t^2), \\
+\mathcal{L}_{\mathrm{eig}} ={}& \mathrm{mean}\left[(|\lambda_i|-\rho_{\mathrm{target}})^2\right].
+\end{aligned}
 $$
 
 In the supplied **one-shot** implementation, the Lyapunov residual term is explicitly set to **zero** for both DeepKoopNet and GRU-KalmanNet. Therefore, setting `--lyap_weight` to a nonzero value does not activate a nontrivial Lyapunov regularizer in this code version.
