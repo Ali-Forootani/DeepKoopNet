@@ -174,7 +174,7 @@ For the benchmark settings, $\rho_{\min}=0.50$ and $\rho_{\max}=0.95$. Thus, the
 
 The shared comparison implementation uses the objective
 
-$$
+\[
 \begin{aligned}
 \mathcal{L} ={}& \mathcal{L}_{\mathrm{state}}
 + \lambda_g \mathcal{L}_{\mathrm{gain}}
@@ -184,7 +184,7 @@ $$
 \mathcal{L}_{\mathrm{gain}} ={}& \mathrm{mean}(K_t^2), \\
 \mathcal{L}_{\mathrm{eig}} ={}& \mathrm{mean}\left[(|\lambda_i|-\rho_{\mathrm{target}})^2\right].
 \end{aligned}
-$$
+\]
 
 In the supplied **one-shot** implementation, the Lyapunov residual term is explicitly set to **zero** for both DeepKoopNet and GRU-KalmanNet. Therefore, setting `--lyap_weight` to a nonzero value does not activate a nontrivial Lyapunov regularizer in this code version.
 
